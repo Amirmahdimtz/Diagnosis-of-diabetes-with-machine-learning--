@@ -1,0 +1,6 @@
+.vscode/
+.stmcufinder/
+.keras/
+*.db
+*.dat
+*.zip
