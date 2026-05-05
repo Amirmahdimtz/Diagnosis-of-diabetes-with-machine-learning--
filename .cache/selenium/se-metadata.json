@@ -1,0 +1,11 @@
+{
+  "browsers": [],
+  "drivers": [
+    {
+      "major_browser_version": "122",
+      "driver_name": "msedgedriver",
+      "driver_version": "122.0.2365.52",
+      "driver_ttl": 1709039829
+    }
+  ]
+}
